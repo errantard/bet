@@ -78,10 +78,13 @@ window.ROUNDS = [
       14: { odd: 52.6, betAmount: 10000 },
       15: { odd: 41.1, betAmount: 10000 },
       16: { odd: 16.5, betAmount: 10000 },
-      17: { odd: 126.2, betAmount: 10000 }
+      17: { odd: 126.2, betAmount: 10000 },
+      18: { odd: 72.0, betAmount: 10000 },
+      19: { odd: 72.0, betAmount: 10000 },
+      20: { odd: 24.5, betAmount: 10000 }
     },
 
-    // ※ 회차 중간 추가분은 기존 id(m1~m28) 유지 + 새 경기 m29~ (이미 입력한 결과 보존용)
+    // ※ 회차 중간 추가분은 기존 id(m1~m31) 유지 + 새 경기 m32~ (이미 입력한 결과 보존용)
     matches: [
       { id: "m1", time: "11.27 17:40", league: "호주 A리그", type: "승무패", home: "맥아서FC", away: "멜버른 시티", pickTarget: "home", odd: "2.70", combs: [1, 2] },
       { id: "m2", time: "11.28 04:30", league: "독일 분데스리가", type: "H-1.0", home: "베르더 브레멘", away: "묀헨글라트바흐", pickTarget: "home", odd: "2.55", combs: [1, 3, 7] },
@@ -108,12 +111,15 @@ window.ROUNDS = [
       { id: "m30", time: "11.29 01:15", league: "프랑스 리그1", type: "H+1.0", home: "앙제SCO", away: "RC랑스", pickTarget: "draw", odd: "3.35", combs: [17] },
       { id: "m15", time: "11.29 04:45", league: "프랑스 리그1", type: "H+1.0", home: "르망FC", away: "릴OSC", pickTarget: "draw", odd: "3.30", combs: [5, 15] },
       { id: "m29", time: "11.29 04:45", league: "프랑스 리그1", type: "승무패", home: "르망FC", away: "릴OSC", pickTarget: "away", odd: "1.83", combs: [16] },
+      { id: "m32", time: "11.29 21:00", league: "잉글랜드 챔피언십", type: "승무패", home: "스완지 시티", away: "카디프 시티", pickTarget: "home", odd: "1.92", combs: [18, 19] },
+      { id: "m33", time: "11.29 22:00", league: "스페인 라리가", type: "승무패", home: "발렌시아", away: "오사수나", pickTarget: "home", odd: "1.99", combs: [18, 19] },
       { id: "m31", time: "11.29 22:30", league: "네덜란드 에레디비시", type: "승무패", home: "페예노르트", away: "AFC아약스", pickTarget: "away", odd: "2.60", combs: [15] },
-      { id: "m26", time: "11.29 23:05", league: "잉글랜드 프리미어리그", type: "승무패", home: "풀럼", away: "AFC본머스", pickTarget: "away", odd: "2.30", combs: [10, 15, 16, 17] },
-      { id: "m16", time: "11.30 01:15", league: "프랑스 리그1", type: "승무패", home: "툴루즈", away: "스타드 렌", pickTarget: "home", odd: "2.26", combs: [5] },
-      { id: "m17", time: "11.30 04:45", league: "프랑스 리그1", type: "승무패", home: "올랭피크 리옹", away: "AS모나코", pickTarget: "home", odd: "2.08", combs: [2, 4, 5, 9, 11, 12, 13, 14, 15, 16] },
+      { id: "m26", time: "11.29 23:05", league: "잉글랜드 프리미어리그", type: "승무패", home: "풀럼", away: "AFC본머스", pickTarget: "away", odd: "2.30", combs: [10, 15, 16, 17, 18, 19, 20] },
+      { id: "m16", time: "11.30 01:15", league: "프랑스 리그1", type: "승무패", home: "툴루즈", away: "스타드 렌", pickTarget: "home", odd: "2.26", combs: [5, 18, 19] },
+      { id: "m34", time: "11.30 01:30", league: "독일 분데스리가", type: "H-1.0", home: "TSG1899 호펜하임", away: "아우크스부르크", pickTarget: "home", odd: "2.65", combs: [20] },
+      { id: "m17", time: "11.30 04:45", league: "프랑스 리그1", type: "승무패", home: "올랭피크 리옹", away: "AS모나코", pickTarget: "home", odd: "2.08", combs: [2, 4, 5, 9, 11, 12, 13, 14, 15, 16, 18, 19, 20] },
       { id: "m27", time: "11.30 04:45", league: "프랑스 리그1", type: "H-1.0", home: "올랭피크 리옹", away: "AS모나코", pickTarget: "draw", odd: "3.60", combs: [10] },
-      { id: "m28", time: "11.30 05:00", league: "스페인 라리가", type: "승무패", home: "레알 소시에다드", away: "세비야", pickTarget: "home", odd: "1.93", combs: [9, 10, 11, 12, 14] }
+      { id: "m28", time: "11.30 05:00", league: "스페인 라리가", type: "승무패", home: "레알 소시에다드", away: "세비야", pickTarget: "home", odd: "1.93", combs: [9, 10, 11, 12, 14, 18, 19, 20] }
     ]
   }
 ];
