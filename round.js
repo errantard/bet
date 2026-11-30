@@ -74,13 +74,21 @@ window.ROUNDS = [
     round: "142",
 
     combos: {
-      1: { odd: 5.3, betAmount: 30000 }
+      1: { odd: 5.3, betAmount: 30000 },
+      2: { odd: 6.1, betAmount: 30000 },
+      3: { odd: 15.8, betAmount: 20000 }
     },
+
+    // ※ 회차 중간 추가분은 기존 id(m1~m3) 유지 + 새 경기 m4~ (이미 입력한 결과 보존용)
+    // ※ m2 조합2는 구매 배당 1.87 (조합 총배당 6.1로 당첨금 계산)
 
     matches: [
       { id: "m1", time: "11.30 10:30", league: "NBA", type: "H-2.5", home: "골든스테이트 워리어스", away: "LA 클리퍼스", pickTarget: "home", odd: "1.66", combs: [1] },
-      { id: "m2", time: "11.30 19:00", league: "WKBL", type: "승패", home: "우리은행 우리WON", away: "신한은행 에스버드", pickTarget: "away", odd: "1.59", combs: [1] },
-      { id: "m3", time: "12.02 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "입스위치 타운", pickTarget: "home", odd: "2.01", combs: [1] }
+      { id: "m2", time: "11.30 19:00", league: "WKBL", type: "승패", home: "우리은행 우리WON", away: "신한은행 에스버드", pickTarget: "away", odd: "1.59", combs: [1, 2] },
+      { id: "m5", time: "11.30 19:00", league: "WKBL", type: "승5패", home: "우리은행 우리WON", away: "신한은행 에스버드", pickTarget: "away", odd: "2.90", combs: [3] },
+      { id: "m3", time: "12.02 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "입스위치 타운", pickTarget: "home", odd: "2.01", combs: [1, 2, 3] },
+      { id: "m4", time: "12.02 19:00", league: "K리그2", type: "승무패", home: "서울 이랜드", away: "부산 아이파크", pickTarget: "home", odd: "1.61", combs: [2] },
+      { id: "m6", time: "12.02 19:00", league: "K리그2", type: "H-1.0", home: "서울 이랜드", away: "부산 아이파크", pickTarget: "home", odd: "2.70", combs: [3] }
     ]
   }
 ];
