@@ -6,59 +6,6 @@
 // pickTarget: "home"(승) | "draw"(무) | "away"(패) / combs: 이 경기가 들어간 조합 번호들
 window.ROUNDS = [
   {
-    round: "140",
-
-    combos: {
-      1: { odd: 27.5, betAmount: 15000 },
-      2: { odd: 23.0, betAmount: 15000 },
-      3: { odd: 67.4, betAmount: 10000 },
-      4: { odd: 115.4, betAmount: 10000 },
-      5: { odd: 33.8, betAmount: 10000 },
-      6: { odd: 27.1, betAmount: 10000 },
-      7: { odd: 40.9, betAmount: 10000 },
-      8: { odd: 25.4, betAmount: 10000 },
-      9: { odd: 78.0, betAmount: 10000 },
-      10: { odd: 18.9, betAmount: 10000 },
-      11: { odd: 24.2, betAmount: 15000 },
-      12: { odd: 39.0, betAmount: 10000 },
-      13: { odd: 23.6, betAmount: 15000 }
-    },
-
-    // ※ 회차 중간 추가분은 기존 id(m1~m18) 유지 + 새 경기 m19~ (이미 입력한 결과 보존용)
-    matches: [
-      { id: "m14", time: "11.25 18:30", league: "일본 J2리그", type: "승무패", home: "반라우레 하치노헤FC", away: "알비렉스 니가타", pickTarget: "away", odd: "2.20", combs: [9] },
-      { id: "m15", time: "11.25 18:30", league: "일본 J2리그", type: "H+1.0", home: "반라우레 하치노헤FC", away: "알비렉스 니가타", pickTarget: "away", odd: "4.95", combs: [8] },
-      { id: "m16", time: "11.25 18:30", league: "일본 J2리그", type: "H+1.0", home: "FC이마바리", away: "테게바자로 미야자키", pickTarget: "draw", odd: "3.20", combs: [9] },
-      { id: "m17", time: "11.25 18:30", league: "일본 J2리그", type: "승무패", home: "FC이마바리", away: "테게바자로 미야자키", pickTarget: "away", odd: "1.53", combs: [8] },
-      { id: "m1", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "미토 홀리호크", away: "도쿄 베르디", pickTarget: "draw", odd: "2.90", combs: [4, 5] },
-      { id: "m12", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "미토 홀리호크", away: "도쿄 베르디", pickTarget: "home", odd: "2.65", combs: [7] },
-      { id: "m13", time: "11.25 19:00", league: "일본 J1리그", type: "U/O 2.5", home: "미토 홀리호크", away: "도쿄 베르디", pickTarget: "away", odd: "2.33", combs: [6] },
-      { id: "m2", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "제프 유나이티드", away: "나고야 그램퍼스", pickTarget: "home", odd: "2.85", combs: [3, 4, 5, 6] },
-      { id: "m3", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "파지아노 오카야마", away: "시미즈 에스펄스", pickTarget: "home", odd: "1.86", combs: [2, 4, 7] },
-      { id: "m4", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "파지아노 오카야마", away: "시미즈 에스펄스", pickTarget: "draw", odd: "3.15", combs: [3] },
-      { id: "m5", time: "11.25 19:00", league: "일본 J1리그", type: "H+1.0", home: "V바렌 나가사키", away: "가와사키 프론탈레", pickTarget: "draw", odd: "3.60", combs: [1] },
-      { id: "m6", time: "11.25 19:00", league: "일본 J1리그", type: "승무패", home: "V바렌 나가사키", away: "가와사키 프론탈레", pickTarget: "away", odd: "1.78", combs: [2, 8] },
-      { id: "m18", time: "11.25 19:00", league: "일본 J1리그", type: "H+1.0", home: "V바렌 나가사키", away: "가와사키 프론탈레", pickTarget: "away", odd: "2.70", combs: [9] },
-      { id: "m7", time: "11.25 19:00", league: "일본 J2리그", type: "승무패", home: "콘사도레 삿포로", away: "후지에다 MYFC", pickTarget: "home", odd: "1.83", combs: [1, 2, 3, 4, 5, 6, 7] },
-      { id: "m8", time: "11.26 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "번리", away: "버밍엄 시티", pickTarget: "away", odd: "2.23", combs: [1, 5, 6, 7] },
-      { id: "m9", time: "11.26 05:00", league: "잉글랜드 챔피언십", type: "승무패", home: "스토크 시티", away: "밀월", pickTarget: "home", odd: "2.03", combs: [2, 7, 8] },
-      { id: "m10", time: "11.26 05:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "스토크 시티", away: "밀월", pickTarget: "home", odd: "4.10", combs: [3, 4, 9] },
-      { id: "m19", time: "11.27 02:45", league: "컨퍼런스리그", type: "승무패", home: "파포스FC", away: "미트윌란", pickTarget: "away", odd: "2.00", combs: [10] },
-      { id: "m20", time: "11.27 02:45", league: "컨퍼런스리그", type: "H+1.0", home: "파포스FC", away: "미트윌란", pickTarget: "draw", odd: "3.80", combs: [12] },
-      { id: "m21", time: "11.27 02:45", league: "컨퍼런스리그", type: "H-1.0", home: "SK브란", away: "AGF오르후스", pickTarget: "home", odd: "3.45", combs: [10] },
-      { id: "m22", time: "11.27 02:45", league: "컨퍼런스리그", type: "승무패", home: "SK브란", away: "AGF오르후스", pickTarget: "home", odd: "1.90", combs: [11, 12, 13] },
-      { id: "m23", time: "11.27 02:45", league: "유로파리그", type: "승무패", home: "셀타 비고", away: "AFC본머스", pickTarget: "away", odd: "1.83", combs: [10, 11, 12] },
-      { id: "m24", time: "11.27 02:45", league: "유로파리그", type: "H-1.0", home: "올랭피크 마르세유", away: "레프스키 소피아", pickTarget: "home", odd: "1.96", combs: [11] },
-      { id: "m25", time: "11.27 02:45", league: "유로파리그", type: "승무패", home: "올림피아코스", away: "AC밀란", pickTarget: "away", odd: "2.21", combs: [13] },
-      { id: "m11", time: "11.27 05:00", league: "컨퍼런스리그", type: "승무패", home: "SC프라이부르크", away: "트벤테", pickTarget: "home", odd: "1.87", combs: [1, 2] },
-      { id: "m26", time: "11.27 05:00", league: "컨퍼런스리그", type: "U/O 3.5", home: "SC프라이부르크", away: "트벤테", pickTarget: "home", odd: "1.49", combs: [10] },
-      { id: "m27", time: "11.27 05:00", league: "컨퍼런스리그", type: "H-1.0", home: "SC프라이부르크", away: "트벤테", pickTarget: "home", odd: "2.95", combs: [12, 13] },
-      { id: "m28", time: "11.27 05:00", league: "컨퍼런스리그", type: "승무패", home: "SC프라이부르크", away: "트벤테", pickTarget: "draw", odd: "3.55", combs: [11] },
-      { id: "m29", time: "11.27 05:00", league: "컨퍼런스리그", type: "승무패", home: "하이두크 스플리트", away: "신트트라위던", pickTarget: "home", odd: "1.90", combs: [13] }
-    ]
-  },
-
-  {
     round: "141",
 
     combos: {
@@ -120,6 +67,20 @@ window.ROUNDS = [
       { id: "m17", time: "11.30 04:45", league: "프랑스 리그1", type: "승무패", home: "올랭피크 리옹", away: "AS모나코", pickTarget: "home", odd: "2.08", combs: [2, 4, 5, 9, 11, 12, 13, 14, 15, 16, 18, 19, 20] },
       { id: "m27", time: "11.30 04:45", league: "프랑스 리그1", type: "H-1.0", home: "올랭피크 리옹", away: "AS모나코", pickTarget: "draw", odd: "3.60", combs: [10] },
       { id: "m28", time: "11.30 05:00", league: "스페인 라리가", type: "승무패", home: "레알 소시에다드", away: "세비야", pickTarget: "home", odd: "1.93", combs: [9, 10, 11, 12, 14, 18, 19, 20] }
+    ]
+  },
+
+  {
+    round: "142",
+
+    combos: {
+      1: { odd: 5.3, betAmount: 30000 }
+    },
+
+    matches: [
+      { id: "m1", time: "11.30 10:30", league: "NBA", type: "H-2.5", home: "골든스테이트 워리어스", away: "LA 클리퍼스", pickTarget: "home", odd: "1.66", combs: [1] },
+      { id: "m2", time: "11.30 19:00", league: "WKBL", type: "승패", home: "우리은행 우리WON", away: "신한은행 에스버드", pickTarget: "away", odd: "1.59", combs: [1] },
+      { id: "m3", time: "12.02 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "입스위치 타운", pickTarget: "home", odd: "2.01", combs: [1] }
     ]
   }
 ];
