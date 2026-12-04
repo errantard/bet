@@ -569,6 +569,23 @@
     .ss-btn:disabled { opacity: 0.4; }
     .btn-reset-match.has-score { color: #fbbf24; border-color: #5b4a1a; background: #1d1a10; font-size: 0.9rem; }
     .tag-unentered { font-size: 0.66rem; color: #fbbf24; border: 1px dashed #5b4a1a; padding: 0 5px; border-radius: 4px; }
+
+    /* [전송▾] 메뉴 + 조합 카드 접기 버튼 */
+    .act-caret { font-size: 0.7em; margin-left: 2px; opacity: 0.8; }
+    .act-menu { position: absolute; z-index: 61; top: 40px; right: 80px; min-width: 140px; background: #111a2b; border: 1px solid #26354f; border-radius: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.55); padding: 6px; display: flex; flex-direction: column; gap: 4px; animation: slideDown 0.18s ease-out; }
+    .act-item { display: block; width: 100%; text-align: left; padding: 11px 12px; border-radius: 8px; font-size: 0.88rem; font-weight: bold; cursor: pointer; border: 1px solid transparent; background: transparent; }
+    .act-item.send { color: #34d399; background: #10291f; border-color: #1f6e4a; }
+    .act-item.reset { color: #ff7b72; background: #26161a; border-color: #4e2429; }
+    .act-item:active { transform: scale(0.97); }
+    .btn-fold svg { width: 18px; height: 18px; display: block; }
+    .cards-grid.is-folded { display: none; }
+    .fold-strip { display: none; gap: 3px; flex-wrap: wrap; align-items: center; cursor: pointer; padding: 2px 0; }
+    .fold-strip.show { display: flex; }
+    .fold-dot { min-width: 20px; height: 18px; padding: 0 3px; border-radius: 5px; font-size: 0.66rem; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #2b3a58; color: #64748b; background: #131b2e; }
+    .fold-dot.alive { color: #e2e8f0; }
+    .fold-dot.dead { opacity: 0.3; text-decoration: line-through; }
+    .fold-dot.win { color: #0b1220; background: #34d399; border-color: #34d399; }
+    .fold-hint { font-size: 0.66rem; color: #64748b; margin-left: 2px; }
   </style>
 </head>
 <body>
@@ -581,16 +598,23 @@
           <span class="total-chip" id="totalChip" onclick="toggleTotalPanel()"><span class="sync-indicator" id="syncDot" title="실시간 클라우드 연결됨"></span><span id="totalChipAmt">총 -</span></span>
         </div>
         <div class="header-btns">
-          <button class="btn-action btn-main btn-send" onclick="sendResult()">전송</button>
-          <button class="btn-action btn-reset" onclick="resetAll()">초기화</button>
+          <button class="btn-action btn-main btn-send" id="actBtn" onclick="toggleActMenu(event)">전송 <span class="act-caret">▾</span></button>
           <a class="btn-action btn-fs-icon" href="history.html" title="실적 보기">📊</a>
+          <button class="btn-action btn-fs-icon btn-fold" onclick="toggleCardsFold()" id="foldBtn" title="조합 카드 접기"></button>
           <button class="btn-action btn-fs-icon" onclick="toggleFullscreen()" id="fsBtn" title="전체화면">⛶</button>
+        </div>
+        <!-- [전송▾] 누르면 열리는 메뉴: 전송 / 초기화 -->
+        <div id="actMenu" class="act-menu" style="display: none;">
+          <button class="act-item send" onclick="closeActMenu(); sendResult()">📤 결과 전송</button>
+          <button class="act-item reset" onclick="closeActMenu(); resetAll()">🗑 결과 초기화</button>
         </div>
       </div>
 
       <div id="roundMenu" class="round-menu" style="display: none;"></div>
 
       <div class="cards-grid" id="cardsGrid"></div>
+      <!-- 조합 카드 접었을 때: 조합 번호 한 줄 (탭하면 펼침) -->
+      <div class="fold-strip" id="foldStrip" onclick="toggleCardsFold()"></div>
 
       <!-- 회차 제목 클릭 시 열리는 총배팅금액 패널 -->
       <div id="totalPanel" class="total-panel" style="display: none;"></div>
@@ -793,6 +817,7 @@
     function render() {
       const list = document.getElementById('matchList');
       list.innerHTML = '';
+      applyCardsFold();
       const comboStatus = getComboStatusMap();
 
       matches.forEach(m => {
@@ -1279,6 +1304,57 @@
       ssGroup.forEach(x => { delete state[x.id]; });
       localStorage.setItem(STATE_KEY, JSON.stringify(state));
       closeScoreSheet(); render(); pushStateToCloud();
+    }
+
+    // ===== [전송▾] 메뉴 =====
+    function toggleActMenu(e) {
+      e && e.stopPropagation();
+      const m = document.getElementById('actMenu');
+      if (m.style.display !== 'none') { m.style.display = 'none'; return; }
+      // 메뉴를 [전송▾] 버튼 바로 아래에 붙임 (오른쪽 끝 맞춤)
+      const btn = document.getElementById('actBtn');
+      const host = m.offsetParent || m.parentElement;
+      const br = btn.getBoundingClientRect(), hr = host.getBoundingClientRect();
+      m.style.display = 'flex';
+      m.style.top = (br.bottom - hr.top + 6) + 'px';
+      m.style.right = Math.max(0, hr.right - br.right) + 'px';
+    }
+    function closeActMenu() { const m = document.getElementById('actMenu'); if (m) m.style.display = 'none'; }
+    document.addEventListener('click', e => {
+      if (!e.target.closest('#actMenu') && !e.target.closest('#actBtn')) closeActMenu();
+    });
+
+    // ===== 조합 카드 접기/펼치기 (경기 칸 넓게 보기) =====
+    const FOLD_KEY = 'proto_fold_cards';
+    // 전체화면(⛶)과 같은 얇은 선 스타일 아이콘: 접기 = 가운데 선으로 모이는 화살표 / 펼치기 = 바깥으로 벌어지는 화살표
+    const FOLD_ICON_IN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M8.5 3.5L12 7l3.5-3.5"/><path d="M8.5 20.5L12 17l3.5 3.5"/></svg>';
+    const FOLD_ICON_OUT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M8.5 6.5L12 3l3.5 3.5"/><path d="M8.5 17.5L12 21l3.5-3.5"/></svg>';
+    let cardsFolded = (() => { try { return localStorage.getItem(FOLD_KEY) === '1'; } catch (e) { return false; } })();
+    function applyCardsFold() {
+      const grid = document.getElementById('cardsGrid');
+      const strip = document.getElementById('foldStrip');
+      const btn = document.getElementById('foldBtn');
+      if (grid) grid.classList.toggle('is-folded', cardsFolded);
+      if (btn) { btn.innerHTML = cardsFolded ? FOLD_ICON_OUT : FOLD_ICON_IN; btn.classList.toggle('is-folded', cardsFolded); btn.title = cardsFolded ? '조합 카드 펼치기' : '조합 카드 접기'; }
+      if (strip) {
+        strip.classList.toggle('show', cardsFolded);
+        if (cardsFolded) {
+          const alive = getComboStatusMap();
+          const nums = []; for (let c = 1; c <= TOTAL_COMBS; c++) nums.push(c);
+          strip.innerHTML = nums.map(c => {
+            const cm = matches.filter(m => m.combs.includes(c));
+            const won = cm.length && cm.every(m => state[m.id]?.outcome === m.pickTarget);
+            const cls = won ? 'win' : (alive[c] === false ? 'dead' : 'alive');
+            return `<span class="fold-dot c${c} ${cls}"><span class="card-title" style="font-size:inherit">${c}</span></span>`;
+          }).join('') + '<span class="fold-hint">▾</span>';
+        }
+      }
+    }
+    function toggleCardsFold() {
+      cardsFolded = !cardsFolded;
+      try { localStorage.setItem(FOLD_KEY, cardsFolded ? '1' : '0'); } catch (e) {}
+      if (cardsFolded && typeof activeDrawerCombo !== 'undefined' && activeDrawerCombo !== null) closeDrawer();
+      applyCardsFold();
     }
 
     function toggleFullscreen() {
