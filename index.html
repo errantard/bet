@@ -581,10 +581,21 @@
     .cards-grid.is-folded { display: none; }
     .fold-strip { display: none; gap: 3px; flex-wrap: wrap; align-items: center; cursor: pointer; padding: 2px 0; }
     .fold-strip.show { display: flex; }
-    .fold-dot { min-width: 20px; height: 18px; padding: 0 3px; border-radius: 5px; font-size: 0.66rem; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #2b3a58; color: #64748b; background: #131b2e; }
+    .fold-dot { position: relative; overflow: hidden; min-width: 21px; height: 20px; padding: 0 3px; border-radius: 5px; font-size: 0.66rem; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #2b3a58; color: #64748b; background: #131b2e; }
+    .fold-dot .card-fill-gauge { border-radius: 0; }
+    /* 칩이 작아서 게이지를 두 겹으로 그려 진하게 */
+    .fold-dot .fd-num { position: relative; z-index: 2; font-size: inherit; }
     .fold-dot.alive { color: #e2e8f0; }
+    /* 칩은 작아서 칸 밖으로 번지는 빛은 뺌 (막폴은 테두리 색만 깜빡임, 적중만 큰 카드처럼 초록 빛) */
+    .fold-dot, .fold-dot.alive { box-shadow: none !important; }
+    .fold-dot.win { box-shadow: 0 0 14px #2ea043 !important; }
+    @keyframes pulseChip { 0%,100% { border-color: #b45309; } 50% { border-color: #fde047; } }
     .fold-dot.dead { opacity: 0.3; text-decoration: line-through; }
-    .fold-dot.win { color: #0b1220; background: #34d399; border-color: #34d399; }
+    .fold-dot.dead .card-fill-gauge { display: none; }
+    .fold-dot.win { background: #1a4731; border-color: #2ea043; }
+    .fold-dot.win .card-fill-gauge { background: rgba(46, 160, 67, 0.45) !important; }
+    .fold-dot.win .fd-num { color: #34d399; }
+    .fold-dot.mp { animation: pulseChip 1.3s infinite ease-in-out; border-width: 1.5px; }
     .fold-hint { font-size: 0.66rem; color: #64748b; margin-left: 2px; }
   </style>
 </head>
@@ -1343,9 +1354,13 @@
           const nums = []; for (let c = 1; c <= TOTAL_COMBS; c++) nums.push(c);
           strip.innerHTML = nums.map(c => {
             const cm = matches.filter(m => m.combs.includes(c));
-            const won = cm.length && cm.every(m => state[m.id]?.outcome === m.pickTarget);
-            const cls = won ? 'win' : (alive[c] === false ? 'dead' : 'alive');
-            return `<span class="fold-dot c${c} ${cls}"><span class="card-title" style="font-size:inherit">${c}</span></span>`;
+            const hit = cm.filter(m => state[m.id]?.outcome === m.pickTarget).length;
+            const won = cm.length && hit === cm.length;
+            let cls = won ? 'win' : (alive[c] === false ? 'dead' : 'alive');
+            if (cls === 'alive' && hit > 0 && cm.length - hit === 1) cls += ' mp';   // 막폴
+            const pct = cm.length ? Math.round(hit / cm.length * 100) : 0;
+            // 펼친 카드처럼 진행 게이지 (적중 경기 수 / 전체)
+            return `<span class="fold-dot c${c} ${cls}" title="조합 ${c} · ${hit}/${cm.length}"><span class="card-fill-gauge" style="width:${won ? 100 : pct}%"></span><span class="card-fill-gauge" style="width:${won ? 100 : pct}%"></span><span class="card-title fd-num">${c}</span></span>`;
           }).join('') + '<span class="fold-hint">▾</span>';
         }
       }
