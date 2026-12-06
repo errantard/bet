@@ -47,7 +47,7 @@ window.ROUNDS = [
   {
     round: "144",
 
-    // ※ 회차 중간 추가분은 기존 id(m1~m19) 유지 + 새 경기 m20~m24 (이미 입력한 결과 보존용)
+    // ※ 회차 중간 추가분은 기존 id 유지 + 새 경기 m20~m24(1차 추가), m25~m30(2차 추가) (이미 입력한 결과 보존용)
 
     combos: {
       1: { odd: 38.0, betAmount: 20000 },
@@ -62,7 +62,9 @@ window.ROUNDS = [
       10: { odd: 111.8, betAmount: 5000 },
       11: { odd: 27.6, betAmount: 10000 },
       12: { odd: 29.2, betAmount: 15000 },
-      13: { odd: 36.4, betAmount: 15000 }
+      13: { odd: 36.4, betAmount: 15000 },
+      14: { odd: 27.1, betAmount: 10000 },
+      15: { odd: 19.6, betAmount: 10000 }
     },
 
     matches: [
@@ -83,12 +85,18 @@ window.ROUNDS = [
       { id: "m12", time: "12.06 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "스토크 시티", away: "퀸즈파크 레인저스", pickTarget: "home", odd: "2.20", combs: [5, 8, 11, 12, 13] },
       { id: "m13", time: "12.06 04:00", league: "네덜란드 에레디비시", type: "승무패", home: "AZ알크마르", away: "PSV에인트호번", pickTarget: "away", odd: "1.99", combs: [5, 7, 8, 11] },
       { id: "m23", time: "12.06 09:30", league: "미국 메이저리그사커", type: "승무패", home: "뉴잉글랜드 레볼루션", away: "콜럼버스 크루", pickTarget: "home", odd: "2.17", combs: [11, 12, 13] },
+      { id: "m25", time: "12.06 15:00", league: "호주 A리그", type: "승무패", home: "시드니FC", away: "멜버른 빅토리", pickTarget: "home", odd: "2.12", combs: [15] },
+      { id: "m26", time: "12.06 15:00", league: "일본 J1리그", type: "승무패", home: "감바 오사카", away: "요코하마 F마리노스", pickTarget: "home", odd: "2.05", combs: [14, 15] },
+      { id: "m27", time: "12.06 16:00", league: "일본 J1리그", type: "승무패", home: "가시와 레이솔", away: "아비스파 후쿠오카", pickTarget: "home", odd: "1.40", combs: [14] },
+      { id: "m28", time: "12.06 16:00", league: "일본 J1리그", type: "H-1.0", home: "가시와 레이솔", away: "아비스파 후쿠오카", pickTarget: "home", odd: "2.31", combs: [15] },
+      { id: "m29", time: "12.06 20:30", league: "이탈리아 세리에A", type: "승무패", home: "제노아", away: "토리노", pickTarget: "home", odd: "1.95", combs: [14, 15] },
       { id: "m14", time: "12.06 23:00", league: "이탈리아 세리에A", type: "승무패", home: "SS라치오", away: "아탈란타BC", pickTarget: "home", odd: "1.81", combs: [1, 4] },
       { id: "m15", time: "12.06 23:30", league: "독일 분데스리가", type: "승무패", home: "샬케04", away: "도르트문트", pickTarget: "away", odd: "1.53", combs: [2, 3, 4, 5, 6, 7, 8] },
       { id: "m16", time: "12.06 23:30", league: "독일 분데스리가", type: "H+1.0", home: "샬케04", away: "도르트문트", pickTarget: "away", odd: "2.50", combs: [1] },
-      { id: "m17", time: "12.07 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "토트넘 홋스퍼", away: "아스널", pickTarget: "away", odd: "1.83", combs: [1, 3, 4, 7, 13] },
-      { id: "m18", time: "12.07 04:45", league: "프랑스 리그1", type: "승무패", home: "올랭피크드 마르세유", away: "OGC니스", pickTarget: "home", odd: "1.75", combs: [4] },
+      { id: "m17", time: "12.07 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "토트넘 홋스퍼", away: "아스널", pickTarget: "away", odd: "1.83", combs: [1, 3, 4, 7, 13, 14] },
+      { id: "m18", time: "12.07 04:45", league: "프랑스 리그1", type: "승무패", home: "올랭피크드 마르세유", away: "OGC니스", pickTarget: "home", odd: "1.75", combs: [4, 14] },
       { id: "m19", time: "12.07 04:45", league: "프랑스 리그1", type: "H-1.0", home: "올랭피크드 마르세유", away: "OGC니스", pickTarget: "home", odd: "3.00", combs: [1] },
+      { id: "m30", time: "12.07 05:00", league: "스페인 라리가", type: "승무패", home: "아틀레티코 마드리드", away: "레알 베티스", pickTarget: "home", odd: "1.51", combs: [14] },
       { id: "m24", time: "12.07 05:00", league: "스페인 라리가", type: "H-1.0", home: "아틀레티코 마드리드", away: "레알 베티스", pickTarget: "home", odd: "2.45", combs: [13] }
     ]
   }
