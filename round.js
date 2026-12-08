@@ -65,15 +65,24 @@ window.ROUNDS = [
   {
     round: "145",
 
+    // ※ 회차 중간 추가분은 기존 id(m1~m4) 유지 + 새 경기 m5~m8 (이미 입력한 결과 보존용)
+
     combos: {
-      1: { odd: 39.7, betAmount: 17500 }
+      1: { odd: 39.7, betAmount: 17500 },
+      2: { odd: 35.2, betAmount: 10000 },
+      3: { odd: 19.5, betAmount: 20000 },
+      4: { odd: 19.9, betAmount: 20000 }
     },
 
     matches: [
       { id: "m1", time: "12.08 04:45", league: "이탈리아 세리에A", type: "승무패", home: "ACF피오렌티나", away: "칼리아리", pickTarget: "away", odd: "4.10", combs: [1] },
-      { id: "m2", time: "12.09 02:45", league: "UEFA 챔피언스리그", type: "승무패", home: "비킹FK", away: "페예노르트", pickTarget: "home", odd: "2.17", combs: [1] },
-      { id: "m3", time: "12.09 04:45", league: "잉글랜드 챔피언십", type: "H-1.0", home: "웨스트브로미치", away: "카디프 시티", pickTarget: "home", odd: "2.45", combs: [1] },
-      { id: "m4", time: "12.09 05:00", league: "UEFA 챔피언스리그", type: "승무패", home: "바르셀로나", away: "맨체스터 시티", pickTarget: "home", odd: "1.82", combs: [1] }
+      { id: "m2", time: "12.09 02:45", league: "UEFA 챔피언스리그", type: "승무패", home: "비킹FK", away: "페예노르트", pickTarget: "home", odd: "2.17", combs: [1, 2, 3, 4] },
+      { id: "m5", time: "12.09 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "퀸즈파크 레인저스", away: "울버햄튼 원더러스", pickTarget: "draw", odd: "3.55", combs: [2] },
+      { id: "m8", time: "12.09 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "퀸즈파크 레인저스", away: "울버햄튼 원더러스", pickTarget: "away", odd: "2.01", combs: [3, 4] },
+      { id: "m3", time: "12.09 04:45", league: "잉글랜드 챔피언십", type: "H-1.0", home: "웨스트브로미치", away: "카디프 시티", pickTarget: "home", odd: "2.45", combs: [1, 3] },
+      { id: "m6", time: "12.09 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "웨스트브로미치", away: "카디프 시티", pickTarget: "home", odd: "1.52", combs: [2, 4] },
+      { id: "m4", time: "12.09 05:00", league: "UEFA 챔피언스리그", type: "승무패", home: "바르셀로나", away: "맨체스터 시티", pickTarget: "home", odd: "1.82", combs: [1, 3] },
+      { id: "m7", time: "12.09 05:00", league: "UEFA 챔피언스리그", type: "H-1.0", home: "바르셀로나", away: "맨체스터 시티", pickTarget: "home", odd: "3.00", combs: [2, 4] }
     ]
   }
 ];
