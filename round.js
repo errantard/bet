@@ -30,7 +30,11 @@ window.ROUNDS = [
       3: { odd: 139.7, betAmount: 5000 },
       4: { odd: 54.4, betAmount: 6000 },
       5: { odd: 32.9, betAmount: 10000 },
-      6: { odd: 71.8, betAmount: 5000 }
+      6: { odd: 71.8, betAmount: 5000 },
+      7: { odd: 29.3, betAmount: 5000 },
+      8: { odd: 64.2, betAmount: 10000 },
+      9: { odd: 48.9, betAmount: 10000 },
+      10: { odd: 72.9, betAmount: 5000 }
     },
 
     matches: [
@@ -44,8 +48,13 @@ window.ROUNDS = [
       { id: "m5", time: "12.13 00:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "울버햄튼 원더러스", away: "밀월", pickTarget: "home", odd: "2.18", combs: [1, 3, 4, 6] },
       { id: "m6", time: "12.13 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "포츠머스", away: "버밍엄 시티", pickTarget: "home", odd: "2.65", combs: [2, 3, 4, 6] },
       { id: "m7", time: "12.13 08:30", league: "미국 메이저리그사커", type: "승무패", home: "뉴잉글랜드 레벌루션", away: "샬럿FC", pickTarget: "home", odd: "1.97", combs: [1, 5, 6] },
-      { id: "m11", time: "12.14 01:30", league: "독일 분데스리가", type: "H+1.0", home: "TSG1899 호펜하임", away: "바이에른 뮌헨", pickTarget: "away", odd: "2.65", combs: [4, 5] },
-      { id: "m12", time: "12.14 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "애스턴 빌라", pickTarget: "home", odd: "3.30", combs: [5] }
+      { id: "m13", time: "12.13 22:00", league: "스페인 라리가", type: "H-1.0", home: "아틀레티코 마드리드", away: "발렌시아", pickTarget: "home", odd: "1.93", combs: [7, 8, 9, 10] },
+      { id: "m14", time: "12.13 22:30", league: "네덜란드 에레디비시", type: "H+1.0", home: "흐로닝언", away: "페예노르트", pickTarget: "draw", odd: "3.75", combs: [9, 10] },
+      { id: "m15", time: "12.13 22:30", league: "네덜란드 에레디비시", type: "승무패", home: "흐로닝언", away: "페예노르트", pickTarget: "away", odd: "1.80", combs: [7] },
+      { id: "m16", time: "12.13 23:30", league: "독일 분데스리가", type: "승무패", home: "FSV마인츠05", away: "SC프라이부르크", pickTarget: "away", odd: "2.55", combs: [7, 8, 9, 10] },
+      { id: "m17", time: "12.14 00:45", league: "네덜란드 에레디비시", type: "승무패", home: "AZ알크마르", away: "NEC네이메헌", pickTarget: "away", odd: "3.95", combs: [8, 10] },
+      { id: "m11", time: "12.14 01:30", league: "독일 분데스리가", type: "H+1.0", home: "TSG1899 호펜하임", away: "바이에른 뮌헨", pickTarget: "away", odd: "2.65", combs: [4, 5, 9] },
+      { id: "m12", time: "12.14 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "애스턴 빌라", pickTarget: "home", odd: "3.30", combs: [5, 7, 8] }
     ]
   }
 ];
