@@ -48,7 +48,10 @@ window.ROUNDS = [
     combos: {
       1: { odd: 34.4, betAmount: 7500 },
       2: { odd: 29.3, betAmount: 15000 },
-      3: { odd: 68.2, betAmount: 7500 }
+      3: { odd: 68.2, betAmount: 7500 },
+      4: { odd: 10.0, betAmount: 5000 },
+      5: { odd: 11.4, betAmount: 10000 },
+      6: { odd: 26.8, betAmount: 5000 }
     },
 
     matches: [
@@ -56,9 +59,16 @@ window.ROUNDS = [
       { id: "m2", time: "12.15 05:00", league: "스페인 라리가", type: "승무패", home: "RCD에스파뇰", away: "RC셀타데비고", pickTarget: "home", odd: "2.26", combs: [1, 3] },
       { id: "m3", time: "12.15 05:00", league: "스페인 라리가", type: "H-1.0", home: "RCD에스파뇰", away: "RC셀타데비고", pickTarget: "draw", odd: "3.65", combs: [2] },
       { id: "m4", time: "12.15 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "헐 시티", away: "토트넘 홋스퍼", pickTarget: "home", odd: "3.85", combs: [1, 3] },
+      { id: "m8", time: "12.16 05:00", league: "잉글랜드 리그컵", type: "H-2.0", home: "맨체스터 시티", away: "브래드퍼드 시티", pickTarget: "home", odd: "1.73", combs: [4, 5] },
+      { id: "m9", time: "12.16 05:00", league: "잉글랜드 리그컵", type: "H-3.0", home: "맨체스터 시티", away: "브래드퍼드 시티", pickTarget: "home", odd: "2.75", combs: [6] },
+      { id: "m10", time: "12.16 10:00", league: "NBA", type: "H+4.5", home: "클리블랜드 캐벌리어스", away: "샌안토니오 스퍼스", pickTarget: "away", odd: "1.74", combs: [4, 5] },
       { id: "m5", time: "12.16 19:00", league: "일본 J1리그", type: "승무패", home: "가시마 앤틀러스", away: "FC마치다 젤비아", pickTarget: "home", odd: "2.27", combs: [1, 2, 3] },
+      { id: "m11", time: "12.16 19:00", league: "일본 J1리그", type: "승무패", home: "가시마 앤틀러스", away: "FC마치다 젤비아", pickTarget: "draw", odd: "2.95", combs: [6] },
+      { id: "m12", time: "12.16 19:00", league: "일본 J1리그", type: "U/O 2.5", home: "가시마 앤틀러스", away: "FC마치다 젤비아", pickTarget: "away", odd: "1.89", combs: [5] },
       { id: "m6", time: "12.16 19:00", league: "일본 J1리그", type: "승무패", home: "감바 오사카", away: "가시와 레이솔", pickTarget: "away", odd: "1.74", combs: [1, 2] },
-      { id: "m7", time: "12.16 19:00", league: "일본 J1리그", type: "H+1.0", home: "감바 오사카", away: "가시와 레이솔", pickTarget: "draw", odd: "3.45", combs: [3] }
+      { id: "m13", time: "12.16 19:00", league: "일본 J1리그", type: "승무패", home: "감바 오사카", away: "가시와 레이솔", pickTarget: "home", odd: "3.30", combs: [4] },
+      { id: "m7", time: "12.16 19:00", league: "일본 J1리그", type: "H+1.0", home: "감바 오사카", away: "가시와 레이솔", pickTarget: "draw", odd: "3.45", combs: [3, 6] },
+      { id: "m14", time: "12.16 19:00", league: "일본 J1리그", type: "U/O 2.5", home: "감바 오사카", away: "가시와 레이솔", pickTarget: "home", odd: "2.00", combs: [5] }
     ]
   }
 ];
