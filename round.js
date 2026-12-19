@@ -32,7 +32,8 @@ window.ROUNDS = [
       4: { odd: 51.2, betAmount: 12000 },
       5: { odd: 104.3, betAmount: 10000 },
       6: { odd: 41.0, betAmount: 10000 },
-      7: { odd: 1305.9, betAmount: 1000 }
+      7: { odd: 1305.9, betAmount: 1000 },
+      8: { odd: 27.3, betAmount: 10000 }
     },
 
     matches: [
@@ -42,6 +43,10 @@ window.ROUNDS = [
       { id: "m4", time: "12.19 13:00", league: "호주 A리그", type: "승무패", home: "웰링턴 피닉스", away: "오클랜드FC", pickTarget: "home", odd: "1.95", combs: [1, 2, 3, 4, 5, 7] },
       { id: "m5", time: "12.19 13:00", league: "일본 J1리그", type: "승무패", home: "제프 유나이티드", away: "세레소 오사카", pickTarget: "home", odd: "2.31", combs: [1, 2, 3, 4, 5, 7] },
       { id: "m6", time: "12.19 17:40", league: "호주 A리그", type: "승무패", home: "멜버른 시티", away: "멜버른 빅토리", pickTarget: "home", odd: "2.35", combs: [1, 3, 5] },
+      { id: "m16", time: "12.19 21:30", league: "잉글랜드 챔피언십", type: "승무패", home: "왓포드", away: "볼턴 원더러스", pickTarget: "away", odd: "2.60", combs: [8] },
+      { id: "m17", time: "12.20 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "번리", away: "스토크 시티", pickTarget: "away", odd: "2.45", combs: [8] },
+      { id: "m18", time: "12.20 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "더비 카운티", away: "링컨 시티", pickTarget: "home", odd: "2.08", combs: [8] },
+      { id: "m19", time: "12.20 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "노리치 시티", away: "울버햄튼 원더러스", pickTarget: "away", odd: "2.06", combs: [8] },
       { id: "m7", time: "12.20 02:30", league: "스페인 라리가", type: "승무패", home: "오사수나", away: "비야레알", pickTarget: "away", odd: "2.09", combs: [6] },
       { id: "m8", time: "12.20 02:30", league: "독일 분데스리가", type: "승무패", home: "RB라이프치히", away: "도르트문트", pickTarget: "away", odd: "2.90", combs: [5, 6, 7] },
       { id: "m9", time: "12.20 02:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "리버풀", away: "토트넘 홋스퍼", pickTarget: "home", odd: "1.72", combs: [6] },
