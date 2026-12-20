@@ -33,7 +33,10 @@ window.ROUNDS = [
       5: { odd: 104.3, betAmount: 10000 },
       6: { odd: 41.0, betAmount: 10000 },
       7: { odd: 1305.9, betAmount: 1000 },
-      8: { odd: 27.3, betAmount: 10000 }
+      8: { odd: 27.3, betAmount: 10000 },
+      9: { odd: 25.0, betAmount: 2500 },
+      10: { odd: 32.6, betAmount: 5000 },
+      11: { odd: 47.5, betAmount: 2500 }
     },
 
     matches: [
@@ -50,12 +53,15 @@ window.ROUNDS = [
       { id: "m7", time: "12.20 02:30", league: "스페인 라리가", type: "승무패", home: "오사수나", away: "비야레알", pickTarget: "away", odd: "2.09", combs: [6] },
       { id: "m8", time: "12.20 02:30", league: "독일 분데스리가", type: "승무패", home: "RB라이프치히", away: "도르트문트", pickTarget: "away", odd: "2.90", combs: [5, 6, 7] },
       { id: "m9", time: "12.20 02:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "리버풀", away: "토트넘 홋스퍼", pickTarget: "home", odd: "1.72", combs: [6] },
-      { id: "m10", time: "12.20 20:30", league: "이탈리아 세리에A", type: "승무패", home: "ACF피오렌티나", away: "볼로냐", pickTarget: "away", odd: "2.75", combs: [7] },
-      { id: "m11", time: "12.20 23:30", league: "독일 분데스리가", type: "승무패", home: "SC프라이부르크", away: "VfB슈투트가르트", pickTarget: "home", odd: "1.82", combs: [7] },
-      { id: "m12", time: "12.21 00:15", league: "스페인 라리가", type: "승무패", home: "RC셀타데비고", away: "아틀레티코 마드리드", pickTarget: "away", odd: "1.76", combs: [1, 3, 5, 6, 7] },
-      { id: "m13", time: "12.21 02:00", league: "이탈리아 세리에A", type: "승무패", home: "제노아", away: "우디네세", pickTarget: "home", odd: "2.10", combs: [4, 7] },
+      { id: "m10", time: "12.20 20:30", league: "이탈리아 세리에A", type: "승무패", home: "ACF피오렌티나", away: "볼로냐", pickTarget: "away", odd: "2.75", combs: [7, 10] },
+      { id: "m11", time: "12.20 23:30", league: "독일 분데스리가", type: "승무패", home: "SC프라이부르크", away: "VfB슈투트가르트", pickTarget: "home", odd: "1.82", combs: [7, 9, 10, 11] },
+      { id: "m12", time: "12.21 00:15", league: "스페인 라리가", type: "승무패", home: "RC셀타데비고", away: "아틀레티코 마드리드", pickTarget: "away", odd: "1.76", combs: [1, 3, 5, 6, 7, 9, 10] },
+      { id: "m22", time: "12.21 00:15", league: "스페인 라리가", type: "H+1.0", home: "RC셀타데비고", away: "아틀레티코 마드리드", pickTarget: "away", odd: "3.60", combs: [11] },
+      { id: "m13", time: "12.21 02:00", league: "이탈리아 세리에A", type: "승무패", home: "제노아", away: "우디네세", pickTarget: "home", odd: "2.10", combs: [4, 7, 9, 10, 11] },
       { id: "m14", time: "12.21 05:00", league: "스페인 라리가", type: "H+2.0", home: "데포르티보 아코루냐", away: "레알 마드리드", pickTarget: "home", odd: "2.23", combs: [6] },
-      { id: "m15", time: "12.21 17:00", league: "호주 A리그", type: "H-1.0", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "home", odd: "2.80", combs: [4, 7] }
+      { id: "m15", time: "12.21 17:00", league: "호주 A리그", type: "H-1.0", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "home", odd: "2.80", combs: [4, 7] },
+      { id: "m20", time: "12.21 17:00", league: "호주 A리그", type: "H-1.0", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "draw", odd: "3.45", combs: [9, 11] },
+      { id: "m21", time: "12.21 17:00", league: "호주 A리그", type: "승무패", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "home", odd: "1.64", combs: [10] }
     ]
   }
 ];
