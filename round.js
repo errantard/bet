@@ -6,23 +6,6 @@
 // pickTarget: "home"(승) | "draw"(무) | "away"(패) / combs: 이 경기가 들어간 조합 번호들
 window.ROUNDS = [
   {
-    round: "149",
-
-    combos: {
-      1: { odd: 71.1, betAmount: 7000 },
-      2: { odd: 43.3, betAmount: 10000 }
-    },
-
-    matches: [
-      { id: "m1", time: "12.18 05:00", league: "UEFA 컨퍼런스리그", type: "승무패", home: "AFC아약스", away: "헤타페", pickTarget: "away", odd: "5.50", combs: [1] },
-      { id: "m2", time: "12.18 05:00", league: "UEFA 컨퍼런스리그", type: "H-1.0", home: "AFC아약스", away: "헤타페", pickTarget: "draw", odd: "3.35", combs: [2] },
-      { id: "m3", time: "12.18 05:00", league: "UEFA 컨퍼런스리그", type: "H-1.0", home: "미트월란", away: "HNK하이두크 스플리트", pickTarget: "home", odd: "2.40", combs: [1, 2] },
-      { id: "m4", time: "12.18 05:00", league: "UEFA 컨퍼런스리그", type: "승무패", home: "파포스FC", away: "하트오브 미들로디언", pickTarget: "home", odd: "2.07", combs: [1, 2] },
-      { id: "m5", time: "12.18 05:00", league: "UEFA 컨퍼런스리그", type: "H-1.0", home: "CSKA소피아", away: "FC툰", pickTarget: "home", odd: "2.60", combs: [1, 2] }
-    ]
-  },
-
-  {
     round: "150",
 
     combos: {
@@ -75,6 +58,25 @@ window.ROUNDS = [
       { id: "m20", time: "12.21 17:00", league: "호주 A리그", type: "H-1.0", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "draw", odd: "3.45", combs: [9, 11] },
       { id: "m21", time: "12.21 17:00", league: "호주 A리그", type: "승무패", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "home", odd: "1.64", combs: [10] },
       { id: "m30", time: "12.21 17:00", league: "호주 A리그", type: "U/O 2.5", home: "맥아서FC", away: "센트럴코스트 매리너스", pickTarget: "home", odd: "2.13", combs: [12] }
+    ]
+  },
+
+  {
+    round: "151",
+
+    combos: {
+      1: { odd: 8.1, betAmount: 5000 },
+      2: { odd: 17.9, betAmount: 5000 }
+    },
+
+    matches: [
+      { id: "m1", time: "12.21 12:00", league: "NBA", type: "승무패", home: "LA 클리퍼스", away: "인디애나 페이서스", pickTarget: "away", odd: "1.40", combs: [1] },
+      { id: "m2", time: "12.21 12:00", league: "NBA", type: "H+4.5", home: "LA 클리퍼스", away: "인디애나 페이서스", pickTarget: "away", odd: "1.76", combs: [2] },
+      { id: "m3", time: "12.21 19:00", league: "KBL", type: "승무패", home: "부산KCC 이지스", away: "창원LG 세이커스", pickTarget: "away", odd: "1.49", combs: [1] },
+      { id: "m4", time: "12.21 19:00", league: "KBL", type: "승5패", home: "부산KCC 이지스", away: "창원LG 세이커스", pickTarget: "away", odd: "2.06", combs: [2] },
+      { id: "m5", time: "12.21 19:00", league: "WKBL", type: "승무패", home: "하나은행", away: "신한은행 에스버드", pickTarget: "home", odd: "1.99", combs: [1] },
+      { id: "m6", time: "12.21 19:00", league: "WKBL", type: "승5패", home: "하나은행", away: "신한은행 에스버드", pickTarget: "draw", odd: "2.55", combs: [2] },
+      { id: "m7", time: "12.22 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "첼시", away: "애스턴 빌라", pickTarget: "home", odd: "1.93", combs: [1, 2] }
     ]
   }
 ];
