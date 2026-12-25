@@ -6,32 +6,6 @@
 // pickTarget: "home"(승) | "draw"(무) | "away"(패) / combs: 이 경기가 들어간 조합 번호들
 window.ROUNDS = [
   {
-    round: "151",
-
-    combos: {
-      1: { odd: 8.1, betAmount: 5000 },
-      2: { odd: 17.9, betAmount: 5000 },
-      3: { odd: 41.5, betAmount: 4000 },
-      4: { odd: 34.1, betAmount: 4000 },
-      5: { odd: 174.0, betAmount: 2000 }
-    },
-
-    matches: [
-      { id: "m1", time: "12.21 12:00", league: "NBA", type: "승무패", home: "LA 클리퍼스", away: "인디애나 페이서스", pickTarget: "away", odd: "1.40", combs: [1] },
-      { id: "m2", time: "12.21 12:00", league: "NBA", type: "H+4.5", home: "LA 클리퍼스", away: "인디애나 페이서스", pickTarget: "away", odd: "1.76", combs: [2] },
-      { id: "m3", time: "12.21 19:00", league: "KBL", type: "승무패", home: "부산KCC 이지스", away: "창원LG 세이커스", pickTarget: "away", odd: "1.49", combs: [1] },
-      { id: "m4", time: "12.21 19:00", league: "KBL", type: "승5패", home: "부산KCC 이지스", away: "창원LG 세이커스", pickTarget: "away", odd: "2.06", combs: [2] },
-      { id: "m5", time: "12.21 19:00", league: "WKBL", type: "승무패", home: "하나은행", away: "신한은행 에스버드", pickTarget: "home", odd: "1.99", combs: [1] },
-      { id: "m6", time: "12.21 19:00", league: "WKBL", type: "승5패", home: "하나은행", away: "신한은행 에스버드", pickTarget: "draw", odd: "2.55", combs: [2] },
-      { id: "m7", time: "12.22 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "첼시", away: "애스턴 빌라", pickTarget: "home", odd: "1.93", combs: [1, 2] },
-      { id: "m8", time: "12.23 05:00", league: "이탈리아 슈퍼컵", type: "H-1.0", home: "인테르 밀라노", away: "SS라치오", pickTarget: "draw", odd: "3.50", combs: [3, 4, 5] },
-      { id: "m9", time: "12.23 18:30", league: "일본 FA컵", type: "승무패", home: "FC마치다 젤비아", away: "가시와 레이솔", pickTarget: "home", odd: "2.32", combs: [3, 4, 5] },
-      { id: "m10", time: "12.23 18:30", league: "일본 FA컵", type: "승무패", home: "산프레체 히로시마", away: "감바 오사카", pickTarget: "away", odd: "4.20", combs: [4, 5] },
-      { id: "m11", time: "12.23 19:00", league: "일본 FA컵", type: "승무패", home: "시미즈 에스펄스", away: "가시마 앤틀러스", pickTarget: "home", odd: "5.10", combs: [3, 5] }
-    ]
-  },
-
-  {
     round: "152",
 
     combos: {
@@ -45,6 +19,28 @@ window.ROUNDS = [
       { id: "m3", time: "12.25 16:00", league: "WKBL", type: "승5패", home: "삼성생명", away: "신한은행 에스버드", pickTarget: "away", odd: "2.30", combs: [1, 2] },
       { id: "m4", time: "12.25 16:00", league: "KOVO 여자", type: "H+1.5", home: "정관장", away: "GS칼텍스", pickTarget: "home", odd: "1.55", combs: [1, 2] },
       { id: "m5", time: "12.25 16:30", league: "KBL", type: "승5패", home: "서울SK", away: "서울삼성", pickTarget: "draw", odd: "2.75", combs: [2] }
+    ]
+  },
+
+  {
+    round: "153",
+
+    combos: {
+      1: { odd: 30.6, betAmount: 10000 },
+      2: { odd: 30.2, betAmount: 10000 },
+      3: { odd: 20.8, betAmount: 15000 },
+      4: { odd: 17.7, betAmount: 15000 }
+    },
+
+    matches: [
+      { id: "m1", time: "12.26 17:40", league: "호주 A리그", type: "H-1.0", home: "웨스턴시드니 원더러스", away: "뉴캐슬 제츠", pickTarget: "home", odd: "2.45", combs: [3] },
+      { id: "m2", time: "12.26 21:30", league: "잉글랜드 챔피언십", type: "승무패", home: "볼턴 원더러스", away: "번리", pickTarget: "home", odd: "2.11", combs: [1, 2, 3, 4] },
+      { id: "m3", time: "12.26 21:30", league: "잉글랜드 챔피언십", type: "승무패", home: "셰필드 유나이티드", away: "미들즈브러", pickTarget: "away", odd: "2.02", combs: [2, 3, 4] },
+      { id: "m4", time: "12.26 21:30", league: "잉글랜드 챔피언십", type: "H+1.0", home: "셰필드 유나이티드", away: "미들즈브러", pickTarget: "draw", odd: "3.60", combs: [1] },
+      { id: "m5", time: "12.26 21:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "애스턴 빌라", away: "리즈 유나이티드", pickTarget: "home", odd: "2.02", combs: [1] },
+      { id: "m6", time: "12.27 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "카디프 시티", away: "밀월", pickTarget: "home", odd: "1.99", combs: [1, 2, 3, 4] },
+      { id: "m7", time: "12.27 00:00", league: "잉글랜드 챔피언십", type: "H+1.0", home: "찰턴 애슬레틱", away: "사우샘프턴", pickTarget: "draw", odd: "3.55", combs: [2] },
+      { id: "m8", time: "12.27 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "스토크 시티", away: "렉섬", pickTarget: "home", odd: "2.08", combs: [4] }
     ]
   }
 ];
