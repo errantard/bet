@@ -36,7 +36,9 @@ window.ROUNDS = [
       8: { odd: 43.2, betAmount: 10000 },
       9: { odd: 32.8, betAmount: 5000 },
       10: { odd: 54.0, betAmount: 5000 },
-      11: { odd: 47.8, betAmount: 5000 }
+      11: { odd: 47.8, betAmount: 5000 },
+      12: { odd: 16.1, betAmount: 10000 },
+      13: { odd: 17.5, betAmount: 10000 }
     },
 
     matches: [
@@ -56,8 +58,14 @@ window.ROUNDS = [
       { id: "m14", time: "12.27 15:05", league: "일본 FA컵", type: "H-1.0", home: "가시마 앤틀러스", away: "요코하마FC", pickTarget: "draw", odd: "3.30", combs: [9] },
       { id: "m15", time: "12.27 18:00", league: "호주 A리그", type: "승무패", home: "애들레이드 유나이티드", away: "센트럴코스트 매리너스", pickTarget: "draw", odd: "3.95", combs: [10] },
       { id: "m16", time: "12.27 23:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "첼시", pickTarget: "home", odd: "4.20", combs: [10, 11] },
+      { id: "m19", time: "12.27 23:00", league: "잉글랜드 프리미어리그", type: "H+1.0", home: "코번트리 시티", away: "첼시", pickTarget: "draw", odd: "3.50", combs: [12] },
+      { id: "m20", time: "12.28 01:00", league: "AFC 챔피언스리그 엘리트", type: "승무패", home: "알나스르", away: "알와슬", pickTarget: "home", odd: "2.65", combs: [13] },
       { id: "m17", time: "12.28 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "맨체스터 유나이티드", away: "노팅엄 포리스트", pickTarget: "away", odd: "3.05", combs: [9] },
-      { id: "m18", time: "12.28 17:00", league: "호주 A리그", type: "H-1.0", home: "시드니FC", away: "맥아서FC", pickTarget: "draw", odd: "3.50", combs: [11] }
+      { id: "m21", time: "12.28 01:30", league: "잉글랜드 프리미어리그", type: "U/O 2.5", home: "맨체스터 유나이티드", away: "노팅엄 포리스트", pickTarget: "away", odd: "1.52", combs: [12] },
+      { id: "m22", time: "12.28 01:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "맨체스터 유나이티드", away: "노팅엄 포리스트", pickTarget: "home", odd: "1.88", combs: [13] },
+      { id: "m23", time: "12.28 08:00", league: "NBA", type: "H-7.5", home: "올랜도 매직", away: "밀워키 벅스", pickTarget: "home", odd: "1.75", combs: [12] },
+      { id: "m24", time: "12.28 09:00", league: "NBA", type: "H-5.5", home: "샌안토니오 스퍼스", away: "애틀랜타 호크스", pickTarget: "home", odd: "1.73", combs: [12] },
+      { id: "m18", time: "12.28 17:00", league: "호주 A리그", type: "H-1.0", home: "시드니FC", away: "맥아서FC", pickTarget: "draw", odd: "3.50", combs: [11, 13] }
     ]
   }
 ];
