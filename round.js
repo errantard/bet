@@ -6,23 +6,6 @@
 // pickTarget: "home"(승) | "draw"(무) | "away"(패) / combs: 이 경기가 들어간 조합 번호들
 window.ROUNDS = [
   {
-    round: "152",
-
-    combos: {
-      1: { odd: 16.1, betAmount: 5000 },
-      2: { odd: 9.8, betAmount: 5000 }
-    },
-
-    matches: [
-      { id: "m1", time: "12.24 19:00", league: "KBL", type: "승무패", home: "수원KT 소닉붐", away: "안양정관장", pickTarget: "away", odd: "2.13", combs: [1] },
-      { id: "m2", time: "12.25 14:00", league: "KBL", type: "승5패", home: "고양소노", away: "울산현대모비스", pickTarget: "home", odd: "2.12", combs: [1] },
-      { id: "m3", time: "12.25 16:00", league: "WKBL", type: "승5패", home: "삼성생명", away: "신한은행 에스버드", pickTarget: "away", odd: "2.30", combs: [1, 2] },
-      { id: "m4", time: "12.25 16:00", league: "KOVO 여자", type: "H+1.5", home: "정관장", away: "GS칼텍스", pickTarget: "home", odd: "1.55", combs: [1, 2] },
-      { id: "m5", time: "12.25 16:30", league: "KBL", type: "승5패", home: "서울SK", away: "서울삼성", pickTarget: "draw", odd: "2.75", combs: [2] }
-    ]
-  },
-
-  {
     round: "153",
 
     combos: {
@@ -66,6 +49,25 @@ window.ROUNDS = [
       { id: "m23", time: "12.28 08:00", league: "NBA", type: "H-7.5", home: "올랜도 매직", away: "밀워키 벅스", pickTarget: "home", odd: "1.75", combs: [12] },
       { id: "m24", time: "12.28 09:00", league: "NBA", type: "H-5.5", home: "샌안토니오 스퍼스", away: "애틀랜타 호크스", pickTarget: "home", odd: "1.73", combs: [12] },
       { id: "m18", time: "12.28 17:00", league: "호주 A리그", type: "H-1.0", home: "시드니FC", away: "맥아서FC", pickTarget: "draw", odd: "3.50", combs: [11, 13] }
+    ]
+  },
+
+  {
+    round: "154",
+
+    combos: {
+      1: { odd: 25.2, betAmount: 10000 },
+      2: { odd: 34.1, betAmount: 10000 }
+    },
+
+    matches: [
+      { id: "m1", time: "12.28 17:00", league: "호주 A리그", type: "승무패", home: "시드니FC", away: "맥아서FC", pickTarget: "home", odd: "1.77", combs: [1, 2] },
+      { id: "m2", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "승무패", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "1.66", combs: [1] },
+      { id: "m3", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "3.00", combs: [2] },
+      { id: "m4", time: "12.30 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "토트넘", away: "브라이턴", pickTarget: "away", odd: "2.22", combs: [1] },
+      { id: "m5", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "away", odd: "2.17", combs: [1] },
+      { id: "m6", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "draw", odd: "3.60", combs: [2] },
+      { id: "m7", time: "12.30 17:40", league: "호주 A리그", type: "승무패", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "home", odd: "1.78", combs: [1, 2] }
     ]
   }
 ];
