@@ -58,19 +58,21 @@ window.ROUNDS = [
     combos: {
       1: { odd: 25.2, betAmount: 10000 },
       2: { odd: 34.1, betAmount: 10000 },
-      3: { odd: 59.3, betAmount: 5000 }
+      3: { odd: 59.3, betAmount: 5000 },
+      4: { odd: 32.8, betAmount: 6900 }
     },
 
     matches: [
       { id: "m1", time: "12.28 17:00", league: "호주 A리그", type: "승무패", home: "시드니FC", away: "맥아서FC", pickTarget: "home", odd: "1.77", combs: [1, 2] },
       { id: "m8", time: "12.28 17:00", league: "호주 A리그", type: "H-1.0", home: "시드니FC", away: "맥아서FC", pickTarget: "draw", odd: "3.50", combs: [3] },
-      { id: "m9", time: "12.29 17:45", league: "호주 A리그", type: "승무패", home: "멜버른 빅토리", away: "웰링턴 피닉스", pickTarget: "away", odd: "2.60", combs: [3] },
-      { id: "m2", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "승무패", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "1.66", combs: [1] },
+      { id: "m9", time: "12.29 17:45", league: "호주 A리그", type: "승무패", home: "멜버른 빅토리", away: "웰링턴 피닉스", pickTarget: "away", odd: "2.60", combs: [3, 4] },
+      { id: "m2", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "승무패", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "1.66", combs: [1, 4] },
       { id: "m3", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "3.00", combs: [2, 3] },
       { id: "m4", time: "12.30 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "토트넘", away: "브라이턴", pickTarget: "away", odd: "2.22", combs: [1] },
-      { id: "m5", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "away", odd: "2.17", combs: [1, 3] },
+      { id: "m5", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "away", odd: "2.17", combs: [1, 3, 4] },
       { id: "m6", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "draw", odd: "3.60", combs: [2] },
-      { id: "m7", time: "12.30 17:40", league: "호주 A리그", type: "승무패", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "home", odd: "1.78", combs: [1, 2] }
+      { id: "m7", time: "12.30 17:40", league: "호주 A리그", type: "승무패", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "home", odd: "1.78", combs: [1, 2] },
+      { id: "m10", time: "12.30 17:40", league: "호주 A리그", type: "H-1.0", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "draw", odd: "3.50", combs: [4] }
     ]
   }
 ];
