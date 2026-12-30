@@ -57,9 +57,9 @@ window.ROUNDS = [
     matches: [
       { id: "m1", time: "12.30 17:40", league: "호주 A리그", type: "승무패", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "home", odd: "1.78", combs: [2, 3, 4] },
       { id: "m2", time: "12.30 17:40", league: "호주 A리그", type: "H-1.0", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "draw", odd: "3.50", combs: [1] },
-      { id: "m3", time: "12.30 19:00", league: "KOVO 남자", type: "H-1.5", home: "한국전력 빅스톰", away: "OK저축은행 읏맨", pickTarget: "home", odd: "1.65", combs: [3, 7, 8] },
+      { id: "m3", time: "12.30 19:00", league: "KOVO 남자", type: "H-1.5", home: "한국전력 빅스톰", away: "OK저축은행 읏맨", pickTarget: "home", odd: "1.65", combs: [3] },
       { id: "m10", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "브렌트퍼드", pickTarget: "draw", odd: "3.75", combs: [5] },
-      { id: "m4", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "브렌트퍼드", pickTarget: "home", odd: "3.80", combs: [2] },
+      { id: "m4", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "코번트리 시티", away: "브렌트퍼드", pickTarget: "home", odd: "3.80", combs: [2, 7, 8] },
       { id: "m5", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "크리스털 팰리스", away: "AFC본머스", pickTarget: "draw", odd: "3.55", combs: [1, 9] },
       { id: "m12", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "U/O 2.5", home: "크리스털 팰리스", away: "AFC본머스", pickTarget: "home", odd: "1.99", combs: [8] },
       { id: "m6", time: "12.31 04:30", league: "잉글랜드 프리미어리그", type: "H-1.0", home: "맨체스터 유나이티드", away: "선덜랜드", pickTarget: "home", odd: "2.45", combs: [1, 3, 4, 6, 7, 9] },
