@@ -6,40 +6,6 @@
 // pickTarget: "home"(승) | "draw"(무) | "away"(패) / combs: 이 경기가 들어간 조합 번호들
 window.ROUNDS = [
   {
-    round: "154",
-
-    combos: {
-      1: { odd: 25.2, betAmount: 10000 },
-      2: { odd: 34.1, betAmount: 10000 },
-      3: { odd: 59.3, betAmount: 5000 },
-      4: { odd: 32.8, betAmount: 6900 },
-      5: { odd: 39.3, betAmount: 5000 },
-      6: { odd: 30.2, betAmount: 9000 },
-      7: { odd: 220.1, betAmount: 1000 },
-      8: { odd: 56.6, betAmount: 10000 }
-    },
-
-    matches: [
-      { id: "m1", time: "12.28 17:00", league: "호주 A리그", type: "승무패", home: "시드니FC", away: "맥아서FC", pickTarget: "home", odd: "1.77", combs: [1, 2] },
-      { id: "m8", time: "12.28 17:00", league: "호주 A리그", type: "H-1.0", home: "시드니FC", away: "맥아서FC", pickTarget: "draw", odd: "3.50", combs: [3] },
-      { id: "m11", time: "12.29 12:30", league: "NBA", type: "H-5.5", home: "덴버 너게츠", away: "미네소타 팀버울브스", pickTarget: "home", odd: "1.76", combs: [5] },
-      { id: "m9", time: "12.29 17:45", league: "호주 A리그", type: "승무패", home: "멜버른 빅토리", away: "웰링턴 피닉스", pickTarget: "away", odd: "2.60", combs: [3, 4, 6] },
-      { id: "m2", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "승무패", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "1.66", combs: [1, 4, 7] },
-      { id: "m3", time: "12.30 03:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "렉섬", away: "블랙번 로버스", pickTarget: "home", odd: "3.00", combs: [2, 3, 6] },
-      { id: "m4", time: "12.30 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "토트넘", away: "브라이턴", pickTarget: "away", odd: "2.22", combs: [1, 5] },
-      { id: "m12", time: "12.30 04:30", league: "잉글랜드 프리미어리그", type: "승무패", home: "헐 시티", away: "리즈 유나이티드", pickTarget: "home", odd: "4.00", combs: [7] },
-      { id: "m5", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "away", odd: "2.17", combs: [1, 3, 4, 5, 6, 7, 8] },
-      { id: "m6", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "브리스톨 시티", away: "스토크 시티", pickTarget: "draw", odd: "3.60", combs: [2] },
-      { id: "m13", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "더비 카운티", away: "셰필드 유나이티드", pickTarget: "draw", odd: "3.60", combs: [8] },
-      { id: "m14", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "승무패", home: "스완지 시티", away: "퀸즈파크 레인저스", pickTarget: "home", odd: "2.07", combs: [8] },
-      { id: "m15", time: "12.30 04:45", league: "잉글랜드 챔피언십", type: "H+1.0", home: "왓포드", away: "울버햄튼", pickTarget: "draw", odd: "3.30", combs: [7] },
-      { id: "m16", time: "12.30 05:15", league: "잉글랜드 프리미어리그", type: "H+1.0", home: "에버턴", away: "맨체스터 시티", pickTarget: "away", odd: "2.60", combs: [5, 7] },
-      { id: "m7", time: "12.30 17:40", league: "호주 A리그", type: "승무패", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "home", odd: "1.78", combs: [1, 2, 5, 6, 7] },
-      { id: "m10", time: "12.30 17:40", league: "호주 A리그", type: "H-1.0", home: "브리즈번 로어", away: "퍼스 글로리", pickTarget: "draw", odd: "3.50", combs: [4, 8] }
-    ]
-  },
-
-  {
     round: "155",
 
     combos: {
@@ -69,6 +35,35 @@ window.ROUNDS = [
       { id: "m8", time: "12.31 05:15", league: "잉글랜드 프리미어리그", type: "승무패", home: "애스턴 빌라", away: "리버풀", pickTarget: "home", odd: "2.35", combs: [1, 4] },
       { id: "m14", time: "12.31 11:00", league: "NBA", type: "승패", home: "피닉스 선즈", away: "필라델피아 76s", pickTarget: "away", odd: "2.23", combs: [8] },
       { id: "m9", time: "12.31 17:00", league: "호주 A리그", type: "H+1.0", home: "센트럴코스트 매리너스", away: "멜버른 시티", pickTarget: "draw", odd: "3.40", combs: [2, 6, 7, 9] }
+    ]
+  },
+
+  {
+    round: "2",
+
+    combos: {
+      1: { odd: 123.8, betAmount: 5000 },
+      2: { odd: 59.5, betAmount: 5000 },
+      3: { odd: 57.7, betAmount: 5000 },
+      4: { odd: 21.2, betAmount: 10000 }
+    },
+
+    matches: [
+      { id: "m1", time: "01.01 17:00", league: "호주 A리그", type: "승무패", home: "웨스턴시드니", away: "맥아서FC", pickTarget: "home", odd: "1.51", combs: [4] },
+      { id: "m2", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "버밍엄 시티", away: "포츠머스", pickTarget: "home", odd: "1.66", combs: [4] },
+      { id: "m3", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "H-1.0", home: "버밍엄 시티", away: "포츠머스", pickTarget: "home", odd: "3.00", combs: [1, 2] },
+      { id: "m4", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "브리스톨 시티", away: "웨스트햄", pickTarget: "away", odd: "1.54", combs: [4] },
+      { id: "m5", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "H+1.0", home: "브리스톨 시티", away: "웨스트햄", pickTarget: "away", odd: "2.60", combs: [1] },
+      { id: "m6", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "H+1.0", home: "브리스톨 시티", away: "웨스트햄", pickTarget: "draw", odd: "3.30", combs: [2] },
+      { id: "m7", time: "01.02 00:00", league: "잉글랜드 챔피언십", type: "승무패", home: "웨스트브로미치", away: "스토크 시티", pickTarget: "away", odd: "2.90", combs: [1, 2] },
+      { id: "m8", time: "01.02 02:30", league: "잉글랜드 챔피언십", type: "승무패", home: "번리", away: "셰필드 유나이티드", pickTarget: "away", odd: "2.07", combs: [2] },
+      { id: "m9", time: "01.02 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "리즈 유나이티드", away: "에버턴", pickTarget: "home", odd: "1.71", combs: [1, 3, 4] },
+      { id: "m10", time: "01.02 13:00", league: "호주 A리그", type: "승무패", home: "웰링턴 피닉스", away: "뉴캐슬 제츠", pickTarget: "home", odd: "1.86", combs: [3] },
+      { id: "m11", time: "01.02 13:00", league: "호주 A리그", type: "H-1.0", home: "웰링턴 피닉스", away: "뉴캐슬 제츠", pickTarget: "home", odd: "3.20", combs: [1, 4] },
+      { id: "m12", time: "01.03 05:00", league: "프랑스 리그1", type: "승무패", home: "AS모나코", away: "OGC니스", pickTarget: "home", odd: "1.79", combs: [3] },
+      { id: "m13", time: "01.03 05:00", league: "프랑스 리그1", type: "H-1.0", home: "툴루즈", away: "앙제SCO", pickTarget: "home", odd: "2.28", combs: [3] },
+      { id: "m14", time: "01.03 23:00", league: "프랑스 리그1", type: "승무패", home: "르망FC", away: "올랭피크 리옹", pickTarget: "away", odd: "1.85", combs: [3] },
+      { id: "m15", time: "01.04 04:45", league: "프랑스 리그1", type: "H+1.0", home: "RC랑스", away: "파리 생제르맹", pickTarget: "away", odd: "2.40", combs: [3] }
     ]
   }
 ];
