@@ -45,7 +45,8 @@ window.ROUNDS = [
       1: { odd: 123.8, betAmount: 5000 },
       2: { odd: 59.5, betAmount: 5000 },
       3: { odd: 57.7, betAmount: 5000 },
-      4: { odd: 21.2, betAmount: 10000 }
+      4: { odd: 21.2, betAmount: 10000 },
+      5: { odd: 43.0, betAmount: 10000 }
     },
 
     matches: [
@@ -60,10 +61,12 @@ window.ROUNDS = [
       { id: "m9", time: "01.02 05:00", league: "잉글랜드 프리미어리그", type: "승무패", home: "리즈 유나이티드", away: "에버턴", pickTarget: "home", odd: "1.71", combs: [1, 3, 4] },
       { id: "m10", time: "01.02 13:00", league: "호주 A리그", type: "승무패", home: "웰링턴 피닉스", away: "뉴캐슬 제츠", pickTarget: "home", odd: "1.86", combs: [3] },
       { id: "m11", time: "01.02 13:00", league: "호주 A리그", type: "H-1.0", home: "웰링턴 피닉스", away: "뉴캐슬 제츠", pickTarget: "home", odd: "3.20", combs: [1, 4] },
-      { id: "m12", time: "01.03 05:00", league: "프랑스 리그1", type: "승무패", home: "AS모나코", away: "OGC니스", pickTarget: "home", odd: "1.79", combs: [3] },
+      { id: "m16", time: "01.02 22:00", league: "스페인 라리가", type: "H+1.0", home: "라요 바예카노", away: "AT 마드리드", pickTarget: "away", odd: "2.65", combs: [5] },
+      { id: "m17", time: "01.02 23:00", league: "이탈리아 세리에A", type: "승무패", home: "토리노", away: "베네치아", pickTarget: "home", odd: "2.04", combs: [5] },
+      { id: "m12", time: "01.03 05:00", league: "프랑스 리그1", type: "승무패", home: "AS모나코", away: "OGC니스", pickTarget: "home", odd: "1.79", combs: [3, 5] },
       { id: "m13", time: "01.03 05:00", league: "프랑스 리그1", type: "H-1.0", home: "툴루즈", away: "앙제SCO", pickTarget: "home", odd: "2.28", combs: [3] },
-      { id: "m14", time: "01.03 23:00", league: "프랑스 리그1", type: "승무패", home: "르망FC", away: "올랭피크 리옹", pickTarget: "away", odd: "1.85", combs: [3] },
-      { id: "m15", time: "01.04 04:45", league: "프랑스 리그1", type: "H+1.0", home: "RC랑스", away: "파리 생제르맹", pickTarget: "away", odd: "2.40", combs: [3] }
+      { id: "m14", time: "01.03 23:00", league: "프랑스 리그1", type: "승무패", home: "르망FC", away: "올랭피크 리옹", pickTarget: "away", odd: "1.85", combs: [3, 5] },
+      { id: "m15", time: "01.04 04:45", league: "프랑스 리그1", type: "H+1.0", home: "RC랑스", away: "파리 생제르맹", pickTarget: "away", odd: "2.40", combs: [3, 5] }
     ]
   }
 ];
